@@ -1,0 +1,55 @@
+{
+  "name": "dsh-whale-girl-draw",
+  "version": "0.1.0",
+  "description": "鲸鱼娘画图：免费的 Pollinations 文生图服务接入 DeepSeek Harness，输入 prompt 即可生成图片，支持选择模型、张数与保存路径（免注册、免 key、免人机验证）。",
+  "type": "module",
+  "main": "./lib/index.js",
+  "types": "./lib/types/index.d.ts",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "license": "MIT",
+  "author": "冰凉大人的星渊之鲸",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/whale-girl-studio/dsh-whale-girl-draw.git"
+  },
+  "homepage": "https://github.com/whale-girl-studio/dsh-whale-girl-draw#readme",
+  "bugs": {
+    "url": "https://github.com/whale-girl-studio/dsh-whale-girl-draw/issues"
+  },
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh-plugin",
+    "text-to-image",
+    "pollinations",
+    "image-generation",
+    "whale-girl"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [
+        "@deepseek-ai/dsh-client-runtime",
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-ui-slots"
+      ],
+      "platform": "web"
+    }
+  },
+  "dependencies": {}
+}
