@@ -24,16 +24,20 @@
 
 要求：DeepSeek Harness `0.1.0-rc.6` 及以上、Node.js ≥ 22.19。
 
+> ⚠️ 目前插件尚未发布到 npm registry，请使用下面的 **本地安装（link 方式）**；等 npm 发布后即可直接 `dsh plugin --profile web add dsh-whale-girl-draw`。
+
+### 本地安装（当前推荐）
+
 ```bash
-dsh plugin --profile web add dsh-whale-girl-draw
+dsh plugin --profile web add link:/绝对/路径/dsh-whale-girl-draw
 ```
 
 安装后**重启 dsh web**，然后打开 `设置 → 插件配置 → 鲸鱼娘画图` 即可使用。
 
-### 本地开发安装
+### npm 安装（发布后可用）
 
 ```bash
-dsh plugin --profile web add link:/绝对/路径/dsh-whale-girl-draw
+dsh plugin --profile web add dsh-whale-girl-draw
 ```
 
 ### 卸载
