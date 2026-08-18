@@ -1,0 +1,14 @@
+# DSH bundle layer for dsh-whale-girl-draw（鲸鱼娘画图）
+- insert:
+    - id: dsh-whale-girl-draw
+      name: dsh-whale-girl-draw
+      config:
+        enabled: true
+        # 免费文生图服务（免注册 / 免 key / 免人机验证）
+        imageBase: https://image.pollinations.ai
+        textBase: https://text.pollinations.ai
+        # 默认保存目录；留空 = 每个会话的工作区根目录下的 whale-draw
+        saveRoot: ""
+        # 默认生成尺寸
+        width: 1024
+        height: 1024
